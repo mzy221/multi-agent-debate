@@ -1,0 +1,13 @@
+{
+  "input_path": "/data/home/mengzy/M3MAD-Bench/datasets/outputs_500/mmlu_2k_llm_debate.jsonl",
+  "output_path": "/data/home/mengzy/M3MAD-Bench/experiments/mad_distill/mmlu_top2.jsonl",
+  "task_type": "mcq",
+  "num_queries": 2000,
+  "num_selected_examples": 2791,
+  "top_k": 2,
+  "debate_final_accuracy": 0.6585,
+  "query_any_correct_agent_rate": 0.73,
+  "query_at_least_topk_correct_rate": 0.6655,
+  "avg_correct_agent_cots_per_query": 1.9825,
+  "avg_selected_pairwise_similarity": 0.9254638549311638
+}
